@@ -1,9 +1,9 @@
 {
   "app": "webtv",
-  "version": "v1.6.7",
-  "tag": "webtv-v1.6.7",
-  "fileName": "WebViewTvLive-v1.6.7.apk",
-  "downloadUrl": "https://github.com/engigu/app-releases/releases/download/webtv-v1.6.7/WebViewTvLive-v1.6.7.apk",
-  "sha256": "6197cf025399c70f2bdf1f7a805edff6f3b735c66e522d7cfaf16d64431a97e3",
-  "updatedAt": "2026-12-14T13:31:59Z"
+  "version": "v1.6.8",
+  "tag": "webtv-v1.6.8",
+  "fileName": "WebViewTvLive-v1.6.8.apk",
+  "downloadUrl": "https://github.com/engigu/app-releases/releases/download/webtv-v1.6.8/WebViewTvLive-v1.6.8.apk",
+  "sha256": "c4086d1788b193d3f2166737b76f37029d4cf7d936a5aaad95ae729c06409727",
+  "updatedAt": "2026-12-15T04:11:05Z"
 }
