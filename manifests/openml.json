@@ -1,10 +1,10 @@
 {
   "app": "openml",
-  "version": "v1.2.4",
-  "tag": "openml-v1.2.4",
-  "fileName": "openml-v1.2.4.apk",
-  "downloadUrl": "https://github.com/engigu/app-releases/releases/download/openml-v1.2.4/openml-v1.2.4.apk",
-  "sha256": "53effa9ed49f9d5351c0f281595b4de7d0267bd3874a77a004ff93d5673ad8ed",
-  "size": 11761784,
-  "updatedAt": "2026-12-11T07:38:27Z"
+  "version": "v1.2.5",
+  "tag": "openml-v1.2.5",
+  "fileName": "openml-v1.2.5.apk",
+  "downloadUrl": "https://github.com/engigu/app-releases/releases/download/openml-v1.2.5/openml-v1.2.5.apk",
+  "sha256": "c6a54d2dc8c568e457fea60740eca114fe0906c361f0fd44e9e858c470f7d57d",
+  "size": 11889129,
+  "updatedAt": "2026-12-23T07:33:12Z"
 }
